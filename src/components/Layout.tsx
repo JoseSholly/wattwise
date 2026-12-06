@@ -9,6 +9,7 @@ const nav = [
   { to: '/', label: 'Overview', end: true, short: 'Home' },
   { to: '/v1', label: 'Standard sizing', short: 'v1' },
   { to: '/v2', label: 'Custom sizing', short: 'v2' },
+  { to: '/how-to-calculate', label: 'How to calculate', short: 'Guide' },
 ]
 
 export function Layout() {

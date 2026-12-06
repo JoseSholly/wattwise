@@ -501,6 +501,11 @@ function TechnicalExplanation() {
                   headroom.
                 </p>
               </FadeUp>
+              <FadeUp delay={0.32}>
+                <Link to="/how-to-calculate" className="btn-pill-ghost mt-2 w-fit">
+                  See a step-by-step example <ArrowRight size={16} aria-hidden />
+                </Link>
+              </FadeUp>
             </div>
           </div>
 

@@ -12,6 +12,7 @@ import { LoadsStep } from './components/wizard/LoadsStep'
 import { SpecStep } from './components/wizard/SpecStep'
 import { SystemStep } from './components/wizard/SystemStep'
 import './index.css'
+import { HowToCalculatePage } from './pages/HowToCalculatePage'
 import { LandingPage } from './pages/LandingPage'
 
 const queryClient = new QueryClient({
@@ -41,6 +42,8 @@ createRoot(document.getElementById('root')!).render(
               <Route path="loads" element={<LoadsStep />} />
               <Route path="spec" element={<SpecStep />} />
             </Route>
+
+            <Route path="how-to-calculate" element={<HowToCalculatePage />} />
 
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
